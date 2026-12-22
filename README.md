@@ -46,9 +46,6 @@ Design decisions:
 
 Closed jobs don't count toward the duplicate rule, so a role can be posted again after it is filled, and each posting keeps its own applications and history.
 
-![Duplicate job blocked](docs/screenshots/duplicate_job_blocked.png)
-![Closed job blocked](docs/screenshots/closed_job_blocked.png)
-
 ## Index demo
 To see what an index does, I filtered a separate test table with 300,000 rows.
 - Without an index, the database checked every row: **15.3 ms**
